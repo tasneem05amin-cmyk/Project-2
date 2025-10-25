@@ -1,0 +1,906 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+body{
+    height: 5620px;
+    perspective:600px;
+    background-color: rgb(254, 247, 239);
+}
+.header1{
+    background-color: rgb(211, 190, 165); position:fixed;
+    height:30px; width: 100%;
+}
+.ul1-head1{
+    margin-left:100px;
+}
+.ul1-head1 li{
+    display: inline-block;
+    padding:6px 10px;
+}
+.ul1-head1 li a{
+    color: black; font-style: italic; text-decoration: none; position: relative;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.ul1-head1 li a::after{
+    position: absolute; content: ""; margin-left:-7px;
+    width: 2px; height:0; top:0; left:0; 
+    opacity:1; background-color:black;
+}
+.ul1-head1 li a:hover::after{
+    width:2; height:100%;
+    opacity:1; transition:0.7s;
+}
+.ul1-head1 li a::before{
+    position: absolute; content: ""; margin-left:60px;
+    width: 2px; height:0; bottom:0; left:0; 
+    opacity:1; background-color:black;
+}
+.ul1-head1 li a:hover::before{
+    width:2; height:100%;
+    opacity:1; transition:0.7s;
+}
+.ul1-head1 li .a1::before{
+    position: absolute; content: ""; margin-left:50px;
+    width: 2px; height:0; bottom:0; left:0; 
+    opacity:1; background-color:black;
+}
+.ul1-head1 li .a1:hover::before{
+    width:2; height:100%;
+    opacity:1; transition:0.7s;
+}
+.ul1-head1 li .a2::before{
+    position: absolute; content: ""; margin-left:33px;
+    width: 2px; height:0; bottom:0; left:0; 
+    opacity:1; background-color:black;
+}
+.ul1-head1 li .a2:hover::before{
+    width:2; height:100%;
+    opacity:1; transition:0.7s;
+}
+.ul1-head1 li .a3::before{
+    position: absolute; content: ""; margin-left:50px;
+    width: 2px; height:0; bottom:0; left:0; 
+    opacity:1; background-color:black;
+}
+.ul1-head1 li .a3:hover::before{
+    width:2; height:100%;
+    opacity:1; transition:0.7s;
+}
+.ul2-head1{
+    margin-left:1000px;
+    margin-top: -30px;
+}
+.ul2-head1 li{
+    display: inline-block;
+    padding:6px 10px;
+}
+.ul2-head1 li a{
+    color: black; text-transform: capitalize; font-style: italic; text-decoration: none;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif; transition: all 1s;
+}
+.ul2-head1 li .a4::after{
+    position: absolute; content: ""; margin-left:1090px;
+    width: 2px; height:0; top:0; left:0; margin-top:3px;
+    opacity:1; background-color:black;
+}
+.ul2-head1 li .a4:hover::after{
+    width:2; height:80%;
+    opacity:1; transition:0.7s;
+}
+.ul2-head1 li .a4::before{
+    position: absolute; content: ""; margin-left:1000px;
+    width: 2px; height:0; bottom:0; left:0; bottom:3px;
+    opacity:1; background-color:black;
+}
+.ul2-head1 li .a4:hover::before{
+    width:2; height:80%;
+    opacity:1; transition:0.7s;
+}
+.ul2-head1 li .a5::after{
+    position: absolute; content: ""; margin-left:1220px;
+    width: 2px; height:0; top:0; left:0; margin-top:3px;
+    opacity:1; background-color:black;
+}
+.ul2-head1 li .a5:hover::after{
+    width:2; height:80%;
+    opacity:1; transition:0.7s;
+}
+.ul2-head1 li .a5::before{
+    position: absolute; content: ""; margin-left:1100px;
+    width: 2px; height:0; bottom:0; left:0; bottom:3px;
+    opacity:1; background-color:black;
+}
+.ul2-head1 li .a5:hover::before{
+    width:2; height:80%;
+    opacity:1; transition:0.7s;
+}
+.ul2-head1 li .ai::after{
+    position: absolute; content: ""; margin-left:1257px;
+    width: 2px; height:0; top:0; left:0; margin-top:3.5px;
+    opacity:1; background-color:bisque;
+}
+.ul2-head1 li .ai:hover::after{
+    width:2; height:70%;
+    opacity:1; transition:0.7s;
+}
+.ul2-head1 li .ai::before{
+    position: absolute; content: ""; margin-left:1230px;
+    width: 2px; height:0; bottom:0; left:0; bottom:3.5px;
+    opacity:1; background-color:bisque;
+}
+.ul2-head1 li .ai:hover::before{
+    width:2; height:70%;
+    opacity:1; transition:0.7s;
+}
+.ai i:hover{
+    transform: rotateY(180deg);
+    color: bisque;
+}
+.ul2-head1 li .ai-1::after{
+    position: absolute; content: ""; margin-left: 1292px;
+    width: 2px; height:0; top:0; left:0; margin-top:3.5px;
+    opacity:1; background-color:bisque;
+}
+.ul2-head1 li .ai-1:hover::after{
+    width:2; height:70%;
+    opacity:1; transition:0.7s;
+}
+.ul2-head1 li .ai-1::before{
+    position: absolute; content: ""; margin-left:1265px;
+    width: 2px; height:0; bottom:0; left:0; bottom:3.5px;
+    opacity:1; background-color:bisque;
+}
+.ul2-head1 li .ai-1:hover::before{
+    width:2; height:70%;
+    opacity:1; transition:0.7s;
+}
+.ai-1 i:hover{
+    transform: rotateY(180deg);
+    color: bisque;
+}
+.ul2-head1 li .ai-2::after{
+    position: absolute; content: ""; margin-left: 1330px;
+    width: 2px; height:0; top:0; left:0; margin-top:3.5px;
+    opacity:1; background-color:bisque;
+}
+.ul2-head1 li .ai-2:hover::after{
+    width:2; height:70%;
+    opacity:1; transition:0.7s;
+}
+.ul2-head1 li .ai-2::before{
+    position: absolute; content: ""; margin-left:1304px;
+    width: 2px; height:0; bottom:0; left:0; bottom:3.5px;
+    opacity:1; background-color:bisque;
+}
+.ul2-head1 li .ai-2:hover::before{
+    width:2; height:70%;
+    opacity:1; transition:0.7s;
+}
+.ai-2 i:hover{
+    transform: rotateY(180deg);
+    color: bisque;
+}
+.ul2-head1 li .ai-3::after{
+    position: absolute; content: ""; margin-left: 1369px;
+    width: 2px; height:0; top:0; left:0; margin-top:3.5px;
+    opacity:1; background-color:bisque;
+}
+.ul2-head1 li .ai-3:hover::after{
+    width:2; height:70%;
+    opacity:1; transition:0.7s;
+}
+.ul2-head1 li .ai-3::before{
+    position: absolute; content: ""; margin-left:1343px;
+    width: 2px; height:0; bottom:0; left:0; bottom:3.5px;
+    opacity:1; background-color:bisque;
+}
+.ul2-head1 li .ai-3:hover::before{
+    width:2; height:70%;
+    opacity:1; transition:0.7s;
+}
+.ai-3 i:hover{
+    transform: rotateY(180deg);
+    color: bisque;
+}
+.ul2-head1 li .ai-4::after{
+    position: absolute; content: ""; margin-left: 1410px;
+    width: 2px; height:0; top:0; left:0; margin-top:3.5px;
+    opacity:1; background-color:bisque;
+}
+.ul2-head1 li .ai-4:hover::after{
+    width:2; height:70%;
+    opacity:1; transition:0.7s;
+}
+.ul2-head1 li .ai-4::before{
+    position: absolute; content: ""; margin-left:1382px;
+    width: 2px; height:0; bottom:0; left:0; bottom:3.5px;
+    opacity:1; background-color:bisque;
+}
+.ul2-head1 li .ai-4:hover::before{
+    width:2; height:70%;
+    opacity:1; transition:0.7s;
+}
+.ai-4 i:hover{
+    transform: rotateY(180deg);
+    color: bisque;
+}
+.header2{
+    background-color: rgb(211, 190, 165); position:fixed;
+    height:75px; width: 100%; margin-top:30px;
+}
+.line-head{
+    height:1px; width:100%;
+    background-color: black;
+}
+.logo{
+    height:65px; width:200px; margin:5px 100px;
+    border-radius:150px; 
+}
+.ul1-head2{
+    margin-top:-55px;
+    margin-left:500px;
+}
+.ul1-head2 .li2{
+    display: inline-block;
+    margin-left:30px; 
+}
+.ul1-head2  .a11{
+    text-decoration: none; color: black; font-style: italic;
+    text-transform: capitalize; font-size:24px; position: relative;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.ul1-head2  .a11::after{
+    position: absolute; content: ""; margin-top:-7px;
+    width:0; height:0; top:0; left:0;
+    opacity:1; background-color: black;
+}
+.ul1-head2 .a11:hover::after{
+    width: 100%; height: 2px;
+    opacity:1; transition:0.5s;
+}
+.ul1-head2 .a11::before{
+    position: absolute; content: ""; margin-bottom:-7px;
+    width:0; height:0; bottom:0; left:0;
+    opacity:1; background-color: black;
+}
+.ul1-head2  .a11:hover::before{
+    width: 100%; height: 2px;
+    opacity:1; transition:0.5s;
+}
+
+
+.li2{
+    position:relative; 
+}
+.dropdown-content{
+    position:absolute; width:300px; height:180px; background-color:rgb(207, 182, 152); list-style: none;
+    border-radius:10px; border:1px solid  rgb(232, 205, 173); margin-top:55px; margin-left:-90px; transform: scale(0,0);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif; font-style: italic; visibility: hidden;
+}
+.li2:hover .dropdown-content{
+    visibility: visible; transform: scale(1 , 1);
+    transition: all 0.7s;
+}
+
+.li1{
+    font-size:18px; margin:20px;
+}
+.li-1{
+    font-size:18px; margin:-153px 190px;
+}
+
+.dropdown-content .p1{
+    width: 40px; height: 1px; margin:-15px 19px 10px;
+    background-color: black; 
+}
+.dropdown-content .p0{
+    width: 30px; height: 1px; margin-top:160px;
+    background-color: black; margin-left:188px;
+}
+.li0{
+    margin:10px 20px;
+}
+.li01{
+    margin-left:180px; margin-top:8px;
+}
+.dropdown-content .a0{
+    text-decoration: none; color: rgb(59, 59, 59);
+    font-size:18px;
+}
+.dropdown-content .a0:hover{
+    font-size:22px; color: rgb(252, 232, 209);
+}
+
+.ico-head2{
+margin-top:-20px;
+margin-left:1280px;
+}
+.ico-head2 li{
+    display: inline-block;
+    margin-left:20px;
+}
+.ico-head2 li a{
+    color: black; font-size: 18px;
+}
+.ico-head2 li a:hover{
+    color: bisque;
+}
+.ico2{
+    width:25px; height:25px; margin:-44px 100px;
+    border-radius:50%; background-color:bisque; 
+}
+.ico2 i{
+    margin-top: 4px; margin-left:7px; 
+    font-size: 18px;
+}
+.header3{
+    width:100%; height:30px; position: fixed; position: absolute;
+    background-color: black; margin-top:105px; z-index: 1;
+}
+.p-head3{
+    color: white; text-align: center;
+    margin-top:5px; font-style: italic;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.a-head3{
+    position: absolute; bottom: 7px; text-transform: capitalize;
+    left:955px; color: bisque; font-size:18px; font-style: italic;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.a-head3:hover{
+    letter-spacing:2px; font-size:20px;
+}
+main{
+    background-image: url(../Project2/My-Fashion/home\ image.jpg);
+    width: 100%; height:100vh; 
+    background-position:100px 0; 
+}
+.div-main{
+    padding-top:300px;
+    width: 500px; text-align: center;
+}
+.title1-sec1{
+    font-style: italic; font-size:45px;
+    color:  rgb(211, 190, 165); margin-bottom:20px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.title2-sec1{
+    font-style: italic; font-size:45px; margin-bottom: 20px;
+    color: white; text-transform: capitalize;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.p-sec1{
+    font-style: italic; margin-bottom:30px;
+    color: rgba(255, 255, 255, 0.565);
+}
+.btn-sec1{
+    width: 150px; height: 50px; font-size:25px; background-color:  rgb(211, 190, 165);
+    border: none; text-transform: capitalize; font-style: italic;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.btn-sec1:hover{
+    background-color: rgba(51, 24, 5, 0.478);
+    color: white; cursor:pointer;
+}
+.container1{
+    width: 100%;
+}
+.parent1{
+    display: flex;
+    justify-content: space-evenly; 
+    padding-top:150px;
+}
+.parent1 div{
+    width: 400px; height: 500px;   
+}
+.div1{
+    background-image:url(../Project2/My-Fashion/WhatsApp\ Image\ classic2.jpeg);
+    background-position:-22px -50px; 
+    box-shadow: 0px 0px 200px 20px black inset;
+}
+.div2{
+    background-image:url(../Project2/My-Fashion/WhatsApp\ Image\ classic3.jpeg);
+    background-position:0px -20px;
+    box-shadow: 0px 0px 200px 20px black inset;
+}
+.div3{
+    background-image:url(../Project2/My-Fashion/WhatsApp\ Image\ classic3.jpeg);
+    background-position:-20px -845px;
+    box-shadow: 0px 0px 200px 20px black inset;
+}
+.title-sec2{
+    text-transform: capitalize; text-align: center; font-size:28px;
+    margin-top:410px; color: aliceblue; font-style: italic; margin-bottom:10px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.parent1 div:hover{ 
+    background-size:235%;
+    
+}
+.parent1 a{
+    text-decoration:none; text-transform: capitalize; padding-left:150px;
+    font-size: 25px; color: rgb(211, 190, 165); font-style: italic; display: none;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.parent1 p{
+    width: 95px; height: 2px; margin-left: 145px; display: none;
+    background-color: rgb(211, 190, 165); margin-top:3px;
+}
+.parent1 div:hover a{
+    display: block; 
+}
+.parent1 div:hover p{
+    display: block; 
+}
+.container1 aside h2{
+    padding:150px 50px; text-transform: capitalize;
+    font-size: 35px; font-style: italic;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.container1 aside nav{
+    margin-left: 1030px; margin-top: -180px;
+}
+.container1 nav a{
+    text-decoration:none; color: black; margin-left: 20px;
+    font-size: 30px; font-style: italic; text-transform: capitalize;
+}
+.container1 nav .dress-a{
+    color:  rgb(163, 129, 89);
+}
+.container1 aside .short-line{
+    width:100px; height: 5px; margin-left:1130px;
+    background-color: rgb(163, 129, 89); margin-top:25px;
+}
+.container1 aside .long-line{
+    width: 1390px; height: 0.5px; margin-top: -1px;
+    background-color: black; margin-left:50px;
+}
+.parent2 a  .i-left{
+    font-size: 40px; color: black;
+    padding-top:300px;
+}
+.parent2 a  .i-right{
+    font-size: 40px; color: black;
+    padding-top:300px;
+}
+.parent2{
+    display: flex; 
+    justify-content: space-around;
+}
+.card1, .card2, .card3, .card4{
+    position: relative;  width: 330px; height: 440px; transform-style: preserve-3d;
+    transition: all 1s; margin-top: 100px; 
+}
+.front-dress1, .front-dress2, .front-dress3, .front-dress4{
+    width: 330px; height: 440px; z-index: 1;
+    backface-visibility: hidden; position: absolute;
+}
+.front-dress1{
+    background-image:url(../Project2/My-Fashion/row1-face1-1.jpg);
+    background-size: cover; background-position:-10px 0;
+}
+.front-dress2{
+    background-image: url(../Project2/My-Fashion/row1-face1-2.jpg);
+    background-size: cover; background-position:-10px 0;
+}
+.front-dress3{
+    background-image:url(../Project2/My-Fashion/row1-face1-3.jpg);
+    background-size: cover; background-position:-10px 0px;
+}
+.front-dress4{
+    background-image: url(../Project2/My-Fashion/row1-face1-4.jpg);
+    background-size: cover;
+}
+.back-dress1, .back-dress2, .back-dress3, .back-dress4{
+    transform: rotateY(180deg); position: relative;
+    position: absolute; width: 330px; height: 440px;
+}
+.back-dress1{
+    background-image: url(../Project2/My-Fashion/row1-face2-1.jpg);
+    background-size: cover; background-position:0px -30px;
+}
+.back-dress2{
+    background-image: url(../Project2/My-Fashion/row1-face2-2.jpg);
+    background-size: cover; 
+}
+.back-dress3{
+    background-image: url(../Project2/My-Fashion/row1-face2-3.jpg);
+    background-size: cover;
+}
+.back-dress4{
+    background-image: url(../Project2/My-Fashion/row1-face2-4.jpg);
+    background-size: cover;
+}
+.card1:hover{
+    transform: rotateY(180deg);
+}
+.card2:hover{
+    transform: rotateY(180deg);
+}
+.card3:hover{
+    transform: rotateY(180deg);
+}
+.card4:hover{
+    transform: rotateY(180deg);
+}
+.overlay{
+    position: absolute;
+    width: 100%; height:100%; left:0; top:0;
+    background-color: rgba(0, 0, 0, 0.141);
+}
+.dress-icons{
+    width: 200px; height:50px;
+    background-color:rgb(239, 224, 206);
+    margin:370px 65px;
+}
+.dress-icons a i{
+    font-size:30px; margin:10px 15px;
+    color: black;
+}
+.dress-icons a .i1:hover{
+    width:69px; height: 50px; color: white;
+    background-color:rgb(163, 129, 89) ;
+    margin:0px -1px; padding:10px 20px; 
+}
+.dress-icons a .i2:hover{
+    width:69px; height: 50px; color: white;
+    background-color:rgb(163, 129, 89) ;
+    margin:0px -1px; padding:10px 20px; 
+}
+.dress-icons a .i3:hover{
+    width:69px; height: 50px; color: white;
+    background-color:rgb(163, 129, 89) ;
+    margin:0px -1px; padding:10px 20px; 
+}
+.dress-info h3{
+    font-size: 35px; text-align: center;
+    margin-top:470px; font-style: italic;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.dress-info span{
+    margin-left:100px; font-size:20px; 
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.card:hover .dress-info{
+    transform: rotateY(180deg);
+}
+.card:hover h3{
+    color:rgb(163, 129, 89);
+}
+.container3{
+    width: 100%; height: 400px; position: relative;
+    background-color:rgb(247, 238, 227)  ;
+    margin-top: 300px; text-align: center;
+}
+.container3 a  .i-left{
+    font-size: 40px; color: black; top: 200px;
+    position: absolute; right: 1300px;
+}
+.container3 a  .i-right{
+    font-size: 40px; color: black; top: 190px;
+    position: absolute; left: 1300px;
+}
+.designer-info h2{
+    padding-top: 30px; font-size:45px;
+    font-style: italic; text-transform: capitalize;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.designer-info p{
+    width: 700px; margin:50px 410px; word-spacing:3px;
+    font-size: 20px; text-transform: capitalize;
+    color: rgba(0, 0, 0, 0.485);
+}
+.designer-img{
+    width:130px; height: 130px; margin-left:-300px;
+    border-radius:50%; margin-top:-30px; 
+}
+.private-info{
+    margin:-100px -20px; text-align: center;
+    line-height:30px;
+}
+.private-info h3{
+    font-style: italic; font-size:20px; text-transform: capitalize;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.private-info span{
+    font-size:20px; margin-left:10px;
+    color: rgba(0, 0, 0, 0.485);
+}
+.container4{
+    width: 100%; margin-top:150px;
+    position: relative;
+}
+.container4 h2{
+    text-align: center; font-size: 40px;
+    text-transform: capitalize; font-style: italic;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.container4 a  .i-left{
+    font-size: 40px; color: black;
+    padding-top:220px; 
+}
+.container4 a  .i-right{
+    font-size: 40px; color: black; top:350px;
+    position: absolute;
+}
+.parent3{
+    display: flex; margin-top:80px;
+    justify-content: space-around; margin-right:25px;
+}
+.parent3 div{
+    width: 330px; height: 440px;
+    background-size: cover;
+}
+.casual1{
+    background-image: url(../Project2/My-Fashion/row2-face1-1.jpg);
+    position: relative;
+}
+.casual2{
+    background-image: url(../Project2/My-Fashion/row2-face1-2.jpg);
+    background-position:-30px 0; position: relative;
+}
+.casual3{
+    background-image: url(../Project2/My-Fashion/row2-face1-3.jpg);
+    position: relative;
+}
+.casual4{
+    background-image: url(../Project2/My-Fashion/row2-face1-4.jpg);
+    position: relative;
+}
+.parent3 .casual1::after{
+    position: absolute; content:"";
+    width: 100%; height:0; top:0; left:0; opacity:0.5;
+    background-image: url(../Project2/My-Fashion/row2-face2-1.jpg);
+    background-size: cover; 
+}
+.parent3 .casual1:hover::after{
+    width:100%; height:100%;
+    transition:all 1s; opacity:1;
+}
+.parent3 .casual2::after{
+    position: absolute; content:"";
+    width: 100%; height:0; top:0; left:0; opacity:0.5;
+    background-image: url(../Project2/My-Fashion/row2-face2-2.jpg);
+    background-size: cover; 
+}
+.parent3 .casual2:hover::after{
+    width:100%; height:100%;
+    transition:all 1s; opacity:1;
+}
+.parent3 .casual3::after{
+    position: absolute; content:"";
+    width: 100%; height:0; top:0; left:0; opacity:0.5;
+    background-image: url(../Project2/My-Fashion/row2-face2-3.jpg);
+    background-size: cover; 
+}
+.parent3 .casual3:hover::after{
+    width:100%; height:100%;
+    transition:all 1s; opacity:1;
+}
+.parent3 .casual4::after{
+    position: absolute; content:""; 
+    width: 100%; height:0; top:0; left:0; opacity:0.5;
+    background-image: url(../Project2/My-Fashion/row2-face2-4.jpg);
+    background-size: cover; 
+}
+.parent3 .casual4:hover::after{
+    width:100%; height:100%;
+    transition:all 1s; opacity:1;
+}
+.parent3 div.casual-icons{
+    width: 200px; height:50px; z-index: 1; 
+    background-color:rgb(239, 224, 206); position: absolute;
+    margin:370px 65px; visibility: hidden;
+}
+.parent3 div:hover .casual-icons{
+    visibility: visible;
+}
+.casual-icons a i{
+    font-size:30px; margin:10px 15px;
+    color: black;
+}
+.casual-icons a .i1:hover{
+    width:69px; height: 50px; color: white;
+    background-color:rgb(163, 129, 89) ;
+    margin:0px -1px; padding:10px 20px; 
+}
+.casual-icons a .i2:hover{
+    width:69px; height: 50px; color: white;
+    background-color:rgb(163, 129, 89) ;
+    margin:0px -1px; padding:10px 20px; 
+}
+.casual-icons a .i3:hover{
+    width:69px; height: 50px; color: white;
+    background-color:rgb(163, 129, 89) ;
+    margin:0px -1px; padding:10px 20px; 
+}
+.casual-info h2{
+    font-size: 35px; text-align: center;
+    margin-top:470px; font-style: italic;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.casual-info p{
+    margin-left:100px; font-size:20px; 
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.parent3 div:hover h2{
+    color:rgb(163, 129, 89);
+}
+.container5{
+    width:100%; margin-top:250px;
+}
+.container5 h2{
+    text-align: center; text-transform: capitalize;
+    font-size:45px; font-style: italic;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.parent4{
+    display: flex;
+    justify-content:space-evenly;
+}
+.parent4 div{
+    width:400px; height:500px;
+    margin-top:50px; 
+}
+.img1, .img2, .img3{
+    width:400px; height:450px;
+}
+.parent4 img:hover{
+    transform: scale(1.1 ,1.1);
+}
+.parent4 h3{
+    text-transform: capitalize; margin-top:50px;
+    font-size:23px; font-style: italic; 
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.parent4 div:hover h3{
+    color:rgb(163, 129, 89);
+}
+.parent4 p{
+    margin-top:20px; font-size:18px; margin-bottom: 20px;
+    word-spacing:2px; color: rgb(112, 112, 112);
+}
+.parent4 a{
+    text-transform: capitalize; color: black;
+    font-size:22px; font-style: italic;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.parent4 a:hover{
+    color:rgb(163, 129, 89);
+    font-size: 25px;
+}
+.container6{
+    width:100%; margin-top: 400px;
+    height:220px; display: flex;
+    border:1px solid rgb(192, 192, 192);
+}
+.web-info{
+    width:25%; text-align: center;
+    margin-top:-50px;
+}
+.web-info i{
+    font-size:50px; padding:100px 150px;
+    color: rgb(143, 143, 143); position: relative;
+}
+.web-info i:hover{
+    transform: rotateX(360deg);
+    color:rgb(163, 129, 89) ; transition: all 0.2s;
+}
+.web-info .info{
+    line-height:30px; margin-top:-90px;
+    margin-bottom:50px;
+}
+.web-info .info h3{
+    font-weight: 800; font-style: italic; font-size:22px; text-transform: capitalize;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.web-info .info span{
+    color: rgb(101, 101, 101);
+}
+.container7{
+    width:100%; height:580px; 
+    background-color: rgb(247, 238, 227);
+}
+.last-info{
+    padding:30px 100px; line-height:50px;
+}
+.last-info h2{
+    text-transform: capitalize; font-size:35px; font-style: italic;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.last-info p{
+    font-size:18px; color: rgb(94, 94, 94);
+}
+.user-info{
+    margin-top: -100px;margin-left:580px;
+}
+.user-info input{
+    width:400px; height: 50px; border: none;
+    text-transform: capitalize; font-style: italic;
+    padding-left:20px; font-size:25px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.user-info button{
+    width: 170px; height:50px; font-size:25px;
+    border: none; color: white; font-style: italic;
+    background-color: rgb(163, 129, 89);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.user-info button:hover{
+    transform: scale(1.1 , 1.1);
+    transition: all 0.3s;
+}
+.container7 ul{
+    margin-top:-30px; margin-left:1300px;
+}
+.container7 aside li{
+    display: inline-block; margin-left:10px;
+}
+.container7 li a i{
+    font-size:25px ; color: rgb(107, 106, 106);
+}
+.container7 li a i:hover{
+    color:rgb(152, 114, 72) ; font-size:27px;
+}
+.container7 .last-line{
+    width: 87%; height:1px; margin:30px 100px;
+    background-color: rgb(183, 183, 183);
+}
+.container8{
+    width:100%; height: 410px;
+}
+ .container8 img{
+    width:250px; height:100px;
+    border-radius: 100px; margin:30px 100px;
+} 
+.div10{
+    width:200px; height:250px; 
+    margin:-120px 500px; 
+}
+.parent5 h3{
+    text-transform: capitalize; 
+    font-size: 25px; font-style: italic;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.parent5 li{
+    list-style: none; margin-top:20px;
+}
+.parent5 li a{
+    text-decoration:none; font-size:18px;
+    font-style: italic; color: rgb(79, 79, 79);
+}
+.parent5 li a:hover{
+    font-size:20px; transition: all 0.6s;
+    text-decoration: underline;
+}
+.div11{
+    margin:-250px 770px; width:200px; height:250px; 
+}
+.div12{
+    margin:0 1030px; width:200px; height:250px; 
+}
+.div13{
+    margin:-250px 1290px; width:200px; height:250px; 
+}
+.container8 .last-line2{
+    width: 87%; height:1px; margin:300px 100px;
+    background-color: rgb(183, 183, 183);
+}
+.copy-right{
+    font-size:18px; font-style: italic;
+    margin-top: -275px; text-align: center;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.container8 span{
+    color:rgb(132, 97, 56) ; text-transform: capitalize;
+
+}
+.i0{
+    color: rgb(163, 129, 89);
+    font-size: 22px;
+}
+.copy-right:hover .i0{
+    font-size:25px;
+}
